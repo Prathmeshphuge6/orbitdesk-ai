@@ -1,0 +1,23 @@
+{
+  "request_id": "0459e874-b1eb-499b-85ca-ae34b4ad8420",
+  "timestamp": "2026-08-02T22:56:19.812256",
+  "question": "What causes slow database queries?",
+  "intent": "answerable",
+  "retrieved_chunks": 3,
+  "retrieved_documents": [
+    "doc_a1915b13388c",
+    "DEMO_SCRIPT",
+    "QA_CHECKLIST"
+  ],
+  "similarity_scores": [
+    0.5929646492004395,
+    0.5702719688415527,
+    0.567468523979187
+  ],
+  "retrieval_time_ms": 65.26374816894531,
+  "generation_time_ms": 1335.221290588379,
+  "verification_time_ms": 1.3301372528076172,
+  "retry_count": 0,
+  "total_latency_ms": 1956.7978382110596,
+  "final_status": "success"
+}

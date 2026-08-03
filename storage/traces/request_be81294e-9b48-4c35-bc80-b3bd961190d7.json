@@ -1,0 +1,23 @@
+{
+  "request_id": "be81294e-9b48-4c35-bc80-b3bd961190d7",
+  "timestamp": "2026-08-02T22:57:07.615701",
+  "question": "How do I fix a VPN connection problem?",
+  "intent": "answerable",
+  "retrieved_chunks": 3,
+  "retrieved_documents": [
+    "doc_a1915b13388c",
+    "API",
+    "DEPLOYMENT"
+  ],
+  "similarity_scores": [
+    0.5929306745529175,
+    0.5450200438499451,
+    0.5392066836357117
+  ],
+  "retrieval_time_ms": 54.714202880859375,
+  "generation_time_ms": 1057.5695037841797,
+  "verification_time_ms": 6.189823150634766,
+  "retry_count": 1,
+  "total_latency_ms": 1715.576171875,
+  "final_status": "failed"
+}

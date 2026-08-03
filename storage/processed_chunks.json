@@ -1,0 +1,300 @@
+[
+  {
+    "page_content": "The FastAPI backend exposes the following primary endpoints.",
+    "metadata": {
+      "Header 1": "API Reference",
+      "source_file": "API.md",
+      "document_id": "API",
+      "chunk_id": "b5eb279f-5def-4e4c-9d0d-52f339ef9356",
+      "char_count": 60,
+      "word_count": 8,
+      "estimated_token_count": 10
+    }
+  },
+  {
+    "page_content": "Returns the status of the API.  \n**Response**\n```json\n{\n\"status\": \"ok\",\n\"version\": \"1.0.0\"\n}\n```",
+    "metadata": {
+      "Header 1": "API Reference",
+      "Header 2": "`GET /health`",
+      "source_file": "API.md",
+      "document_id": "API",
+      "chunk_id": "a2b7e348-3d1f-41d1-b17e-b87cf1d2fa5b",
+      "char_count": 96,
+      "word_count": 15,
+      "estimated_token_count": 19
+    }
+  },
+  {
+    "page_content": "Submits a user query to the AI pipeline.  \n**Request**\n```json\n{\n\"question\": \"How do I reset my password?\"\n}\n```  \n**Response**\n```json\n{\n\"answer\": \"To reset your password, visit the settings page...\",\n\"citations\": [\n{\n\"source_id\": \"doc_123\",\n\"passage\": \"Password reset instructions: ...\"\n}\n],\n\"confidence\": 0.95,\n\"intent\": \"account_management\",\n\"requires_human\": false\n}\n```",
+    "metadata": {
+      "Header 1": "API Reference",
+      "Header 2": "`POST /chat`",
+      "source_file": "API.md",
+      "document_id": "API",
+      "chunk_id": "2359d6d0-2daf-4cbe-8939-d20526456aa1",
+      "char_count": 375,
+      "word_count": 52,
+      "estimated_token_count": 67
+    }
+  },
+  {
+    "page_content": "Returns the comprehensive evaluation report for the RAG pipeline.  \n**Response**\n```json\n{\n\"metrics\": {\n\"retrieval_success_rate\": 95.0,\n\"citation_accuracy\": 92.5,\n\"json_validity\": 100.0,\n\"average_latency\": 1200,\n\"retry_count\": 0,\n\"escalation_rate\": 2.5,\n\"questions_processed\": 1042\n},\n\"results\": [...]\n}\n```",
+    "metadata": {
+      "Header 1": "API Reference",
+      "Header 2": "`GET /evaluation`",
+      "source_file": "API.md",
+      "document_id": "API",
+      "chunk_id": "26531687-0fd6-42ec-9618-f4d6b6973f1e",
+      "char_count": 307,
+      "word_count": 33,
+      "estimated_token_count": 42
+    }
+  },
+  {
+    "page_content": "Returns only the high-level metrics without the detailed results payload.  \n**Response**\n```json\n{\n\"metrics\": {\n\"retrieval_success_rate\": 95.0,\n\"citation_accuracy\": 92.5,\n\"json_validity\": 100.0,\n\"average_latency\": 1200,\n\"retry_count\": 0,\n\"escalation_rate\": 2.5,\n\"questions_processed\": 1042\n}\n}\n```",
+    "metadata": {
+      "Header 1": "API Reference",
+      "Header 2": "`GET /metrics`",
+      "source_file": "API.md",
+      "document_id": "API",
+      "chunk_id": "17bd4a48-ea7d-4f79-a1dc-66cc6fc59b1d",
+      "char_count": 297,
+      "word_count": 32,
+      "estimated_token_count": 41
+    }
+  },
+  {
+    "page_content": "*   **Visual:** Show the clean chat interface.\n*   **Action:** Introduce OrbitDesk AI as a specialized internal support agent designed for accuracy and verifiability.\n*   **Talking Points:** Point out the dark mode aesthetic, the clean Next.js architecture, and how it strictly isolates concerns.",
+    "metadata": {
+      "Header 1": "OrbitDesk AI \u2014 Demo Script",
+      "Header 2": "1. Introduction (1 min)",
+      "source_file": "DEMO_SCRIPT.md",
+      "document_id": "DEMO_SCRIPT",
+      "chunk_id": "c2439f1e-c429-4c58-8303-ca5fd110e76a",
+      "char_count": 296,
+      "word_count": 42,
+      "estimated_token_count": 54
+    }
+  },
+  {
+    "page_content": "*   **Action:** Type a standard support question: *\"How do I provision a new VM instance?\"*\n*   **Visual:** Wait for the AI response. Point out the citations at the bottom of the message.\n*   **Action:** Click a citation badge to open the right-side **Evidence Panel**.\n*   **Talking Points:** OrbitDesk doesn't just hallucinate; it pulls exact passages from the vector DB. Show how the evidence panel displays the precise character count and passage, proving the response is grounded.",
+    "metadata": {
+      "Header 1": "OrbitDesk AI \u2014 Demo Script",
+      "Header 2": "2. Core Interaction & The Evidence Panel (2 mins)",
+      "source_file": "DEMO_SCRIPT.md",
+      "document_id": "DEMO_SCRIPT",
+      "chunk_id": "8ffbd4c1-354e-4053-929b-44e7a1be22e2",
+      "char_count": 485,
+      "word_count": 76,
+      "estimated_token_count": 98
+    }
+  },
+  {
+    "page_content": "*   **Action:** Open the **Evaluation Dashboard** using the workspace navigation.\n*   **Visual:** Show the metric cards and progress bars.\n*   **Talking Points:** This is what makes it production-ready. We expose pipeline health natively. Discuss metrics like \"Citation Accuracy\" and \"Escalation Rate\". Mention this uses real backend evaluation data dynamically fetched from the `/evaluation` endpoint.",
+    "metadata": {
+      "Header 1": "OrbitDesk AI \u2014 Demo Script",
+      "Header 2": "3. Evaluation Dashboard (2 mins)",
+      "source_file": "DEMO_SCRIPT.md",
+      "document_id": "DEMO_SCRIPT",
+      "chunk_id": "1e4272d1-7772-4eac-a535-1f4cb7ddc13d",
+      "char_count": 402,
+      "word_count": 54,
+      "estimated_token_count": 70
+    }
+  },
+  {
+    "page_content": "*   **Action:** Shrink the browser window to mobile dimensions.\n*   **Visual:** Show the layout gracefully reflowing.\n*   **Talking Points:** Fully responsive, zero cumulative layout shifts. The Evidence panel tucks away seamlessly.",
+    "metadata": {
+      "Header 1": "OrbitDesk AI \u2014 Demo Script",
+      "Header 2": "4. Mobile & Responsiveness (1 min)",
+      "source_file": "DEMO_SCRIPT.md",
+      "document_id": "DEMO_SCRIPT",
+      "chunk_id": "0b0b3ecf-3277-4038-b682-c90a6ec61938",
+      "char_count": 232,
+      "word_count": 31,
+      "estimated_token_count": 40
+    }
+  },
+  {
+    "page_content": "*   **Action:** Show the `ARCHITECTURE.md` diagram briefly.\n*   **Talking Points:** Powered by a frozen, highly scalable architecture. FastAPI on the backend with LangGraph executing a robust state machine workflow, communicating via strictly structured JSON to a Zustand-managed React frontend.",
+    "metadata": {
+      "Header 1": "OrbitDesk AI \u2014 Demo Script",
+      "Header 2": "5. Architecture Summary (1 min)",
+      "source_file": "DEMO_SCRIPT.md",
+      "document_id": "DEMO_SCRIPT",
+      "chunk_id": "648be6ed-88ef-4137-bdd2-c5d9d151f564",
+      "char_count": 295,
+      "word_count": 39,
+      "estimated_token_count": 50
+    }
+  },
+  {
+    "page_content": "OrbitDesk AI is designed to be deployed as a set of decoupled services.",
+    "metadata": {
+      "Header 1": "Deployment Guide \ud83d\ude80",
+      "source_file": "DEPLOYMENT.md",
+      "document_id": "DEPLOYMENT",
+      "chunk_id": "bef9658e-0cfd-48f7-96a3-f917e2ab5ea2",
+      "char_count": 71,
+      "word_count": 13,
+      "estimated_token_count": 16
+    }
+  },
+  {
+    "page_content": "- Docker & Docker Compose\n- Environment variables configured (see `.env.example`)",
+    "metadata": {
+      "Header 1": "Deployment Guide \ud83d\ude80",
+      "Header 2": "Prerequisites",
+      "source_file": "DEPLOYMENT.md",
+      "document_id": "DEPLOYMENT",
+      "chunk_id": "3a49afb0-c09b-4d77-81c2-f5cafdaf2270",
+      "char_count": 81,
+      "word_count": 11,
+      "estimated_token_count": 14
+    }
+  },
+  {
+    "page_content": "The easiest way to deploy both services together is using the provided `docker-compose.yml`.  \n```bash\n# Clone the repository\ngit clone https://github.com/your-org/orbitdesk-ai.git\ncd orbitdesk-ai\n\n# Set up environment variables\ncp .env.example .env\nnano .env # Add your NVIDIA_API_KEY\n\n# Build and start services in detached mode\ndocker-compose up -d --build\n```\nThis will bind the frontend to port 3000 and the backend to port 8000.",
+    "metadata": {
+      "Header 1": "Deployment Guide \ud83d\ude80",
+      "Header 2": "1. Single Server Deployment (Docker Compose)",
+      "source_file": "DEPLOYMENT.md",
+      "document_id": "DEPLOYMENT",
+      "chunk_id": "ecac9a49-ca2c-47c4-98da-a0b56d24aafd",
+      "char_count": 434,
+      "word_count": 64,
+      "estimated_token_count": 83
+    }
+  },
+  {
+    "page_content": "For a highly available production setup, deploy the services separately:",
+    "metadata": {
+      "Header 1": "Deployment Guide \ud83d\ude80",
+      "Header 2": "2. Cloud Native (Vercel + AWS/Render)",
+      "source_file": "DEPLOYMENT.md",
+      "document_id": "DEPLOYMENT",
+      "chunk_id": "18cee962-03de-4092-bb2a-f3e2c10746df",
+      "char_count": 72,
+      "word_count": 10,
+      "estimated_token_count": 13
+    }
+  },
+  {
+    "page_content": "1. Import the repository into Vercel.\n2. Set the Root Directory to `frontend/`.\n3. Add `NEXT_PUBLIC_API_BASE_URL` to point to your deployed backend URL.\n4. Deploy.",
+    "metadata": {
+      "Header 1": "Deployment Guide \ud83d\ude80",
+      "Header 2": "2. Cloud Native (Vercel + AWS/Render)",
+      "Header 3": "Frontend (Vercel)",
+      "source_file": "DEPLOYMENT.md",
+      "document_id": "DEPLOYMENT",
+      "chunk_id": "923fef5f-9be0-4768-88a7-adfcdab09189",
+      "char_count": 163,
+      "word_count": 25,
+      "estimated_token_count": 32
+    }
+  },
+  {
+    "page_content": "1. Deploy using the `backend.Dockerfile` located in the root directory.\n2. Ensure you inject `NVIDIA_API_KEY` into the runtime environment.\n3. Expose port `8000`.  \n*Note: Ensure CORS settings in `src/api/main.py` are configured to allow the domain of your deployed frontend.*",
+    "metadata": {
+      "Header 1": "Deployment Guide \ud83d\ude80",
+      "Header 2": "2. Cloud Native (Vercel + AWS/Render)",
+      "Header 3": "Backend (Render / AWS ECS)",
+      "source_file": "DEPLOYMENT.md",
+      "document_id": "DEPLOYMENT",
+      "chunk_id": "019f91b1-b25d-464b-b7e3-cce727002312",
+      "char_count": 276,
+      "word_count": 39,
+      "estimated_token_count": 50
+    }
+  },
+  {
+    "page_content": "Before tagging a release, OrbitDesk AI must pass the following QA checklist.",
+    "metadata": {
+      "Header 1": "QA Checklist & Production Readiness",
+      "source_file": "QA_CHECKLIST.md",
+      "document_id": "QA_CHECKLIST",
+      "chunk_id": "a4ce6088-77ba-48bb-8710-e28a223002bc",
+      "char_count": 76,
+      "word_count": 12,
+      "estimated_token_count": 15
+    }
+  },
+  {
+    "page_content": "- [ ] **Basic Inquiry:** User asks a generic question (e.g., \"What is OrbitDesk?\"). System responds correctly.\n- [ ] **Contextual Inquiry:** User asks a domain-specific question. System retrieves relevant chunks, correctly cites them, and populates the Evidence Panel.\n- [ ] **Escalation:** User asks a question completely outside the domain. System successfully sets `requires_human: true`.",
+    "metadata": {
+      "Header 1": "QA Checklist & Production Readiness",
+      "Header 2": "1. User Flows",
+      "source_file": "QA_CHECKLIST.md",
+      "document_id": "QA_CHECKLIST",
+      "chunk_id": "931235b3-2ad4-495c-b533-9961f4b9f906",
+      "char_count": 391,
+      "word_count": 56,
+      "estimated_token_count": 72
+    }
+  },
+  {
+    "page_content": "- [ ] **Responsive Design:** Verified on 320px (Mobile), 768px (Tablet), and 1440px+ (Desktop).\n- [ ] **Dark Mode:** Toggles correctly respecting system preferences; no contrast violations.\n- [ ] **Evidence Panel:** Opens smoothly; characters limit and citation numbers match the text.\n- [ ] **Evaluation Dashboard:** Safely handles empty states, API errors, and displays fetched metrics correctly.",
+    "metadata": {
+      "Header 1": "QA Checklist & Production Readiness",
+      "Header 2": "2. Frontend Validation",
+      "source_file": "QA_CHECKLIST.md",
+      "document_id": "QA_CHECKLIST",
+      "chunk_id": "6a8b3014-24fd-4ff0-96f7-bf56c6bca41f",
+      "char_count": 398,
+      "word_count": 58,
+      "estimated_token_count": 75
+    }
+  },
+  {
+    "page_content": "- [ ] **Dependency Management:** Container builds successfully using `backend.Dockerfile`.\n- [ ] **LangGraph Execution:** All state transitions function without stalling; tracer outputs correct latency logs.\n- [ ] **CORS Configuration:** API accepts requests only from permitted frontend origins.\n- [ ] **LLM Integration:** Handles NVIDIA API timeouts and authentication failures gracefully (500/503 errors).",
+    "metadata": {
+      "Header 1": "QA Checklist & Production Readiness",
+      "Header 2": "3. Backend Validation",
+      "source_file": "QA_CHECKLIST.md",
+      "document_id": "QA_CHECKLIST",
+      "chunk_id": "8f8a21e3-5002-4d11-a6b9-4c823043cc47",
+      "char_count": 408,
+      "word_count": 54,
+      "estimated_token_count": 70
+    }
+  },
+  {
+    "page_content": "- [ ] **Docker Orchestration:** `docker-compose up` cleanly launches both services.\n- [ ] **Environment Variables:** Secrets are passed securely and not baked into images.\n- [ ] **Logging:** No PII is emitted to stdout; errors are strictly typed.  \n---",
+    "metadata": {
+      "Header 1": "QA Checklist & Production Readiness",
+      "Header 2": "4. Operational Readiness",
+      "source_file": "QA_CHECKLIST.md",
+      "document_id": "QA_CHECKLIST",
+      "chunk_id": "e6af02aa-9cd4-4060-a10e-7d5997198dac",
+      "char_count": 252,
+      "word_count": 40,
+      "estimated_token_count": 52
+    }
+  },
+  {
+    "page_content": "Based on the architectural integrity, decoupling of services, the resilience of the LangGraph state machine, and the implementation of real-time pipeline evaluation, **OrbitDesk AI v1.0.0 is conditionally recommended for Production Release.**  \n**Conditions for deployment:**\n1. Horizontal scaling of the vector database (currently local FAISS) must be addressed if traffic exceeds single-node capacity.\n2. NVIDIA API latency must be continuously monitored via the Evaluation Dashboard to prevent timeout cascading.",
+    "metadata": {
+      "Header 1": "QA Checklist & Production Readiness",
+      "Header 2": "Final Assessment: Production Ready",
+      "source_file": "QA_CHECKLIST.md",
+      "document_id": "QA_CHECKLIST",
+      "chunk_id": "2bf6d2f2-285f-4062-b55d-9f8d0a1a0467",
+      "char_count": 515,
+      "word_count": 68,
+      "estimated_token_count": 88
+    }
+  },
+  {
+    "page_content": "[Page 1]\nEnterprise Knowledge Base Dataset\nSample enterprise IT knowledge base for testing and demonstrations.\nKB ID\nCategory\nIssue\nRoot Cause\nResolution\nPriority\nKB-001\nAuthentication\nUser cannot log in\nExpired password\nReset password and clear cache\nHigh\nKB-002\nNetwork\nVPN disconnects\nUnstable internet\nReconnect and update VPN client\nMedium\nKB-003\nEmail\nEmails not syncing\nMailbox quota full\nArchive mail and resync\nMedium\nKB-004\nHardware\nLaptop overheating\nDust in fan\nClean fan and update BIOS\nHigh\nKB-005\nSoftware\nApplication crashes\nCorrupt installation\nReinstall application\nHigh\nKB-006\nDatabase\nSlow queries\nMissing indexes\nCreate indexes and optimize SQL\nHigh\nKB-007\nSecurity\nMFA failure\nTime mismatch\nSync device time and retry\nCritical\nKB-008\nStorage\nDisk full\nLog accumulation\nRotate logs and extend storage\nMedium\nKB-009\nCloud\nVM unavailable\nInstance stopped\nRestart VM and verify monitoring\nHigh\nKB-010\nBackup\nRestore failed\nCorrupt backup\nUse previous recovery point\nCritical\nPage 1 of 1",
+    "metadata": {
+      "chunk_id": "doc_a1915b13388c_chunk_0000",
+      "document_id": "doc_a1915b13388c",
+      "source_file": "Enterprise_Knowledge_Base_Dataset.pdf",
+      "section_title": "Page 1",
+      "page_number": 1,
+      "char_count": 1004,
+      "word_count": 147,
+      "estimated_token_count": 191
+    }
+  }
+]

@@ -1,0 +1,23 @@
+{
+  "request_id": "739bc1a9-1c9e-4094-99ea-5d64a1f6972d",
+  "timestamp": "2026-08-02T23:09:48.906179",
+  "question": "What preventive measures can reduce recurring incidents?\nWhich issues might affect business continuity the most?",
+  "intent": "answerable",
+  "retrieved_chunks": 3,
+  "retrieved_documents": [
+    "doc_a1915b13388c",
+    "DEMO_SCRIPT",
+    "QA_CHECKLIST"
+  ],
+  "similarity_scores": [
+    0.6086210012435913,
+    0.5848407745361328,
+    0.5715949535369873
+  ],
+  "retrieval_time_ms": 67.91520118713379,
+  "generation_time_ms": 1327.0976543426514,
+  "verification_time_ms": 1.4591217041015625,
+  "retry_count": 0,
+  "total_latency_ms": 2600.2838611602783,
+  "final_status": "success"
+}

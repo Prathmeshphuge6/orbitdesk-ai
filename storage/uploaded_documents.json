@@ -1,0 +1,13 @@
+[
+  {
+    "document_id": "doc_a1915b13388c",
+    "filename": "Enterprise_Knowledge_Base_Dataset.pdf",
+    "sha256": "bec67be0a41dfeff75ab41763c8c87f7fde2313d3786fd6981d4a68711a50701",
+    "uploaded_at": "2026-08-02T22:53:47.894948+00:00",
+    "file_size": 2962,
+    "page_count": 1,
+    "chunk_count": 1,
+    "embedding_model": "BAAI/bge-small-en-v1.5",
+    "status": "indexed"
+  }
+]

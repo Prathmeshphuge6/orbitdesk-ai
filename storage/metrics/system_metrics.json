@@ -1,0 +1,9 @@
+{
+  "total_requests": 28,
+  "average_latency_ms": 1871.4185953140259,
+  "average_retrieval_time_ms": 92.59838717324395,
+  "average_generation_time_ms": 1067.3680901527407,
+  "average_similarity": 0.38480947627907713,
+  "verification_success_rate": 0.6785714285714286,
+  "retry_rate": 0.10714285714285714
+}

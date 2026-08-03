@@ -1,0 +1,22 @@
+{
+  "request_id": "1f5f890b-5860-485e-ba39-85ee667501b7",
+  "timestamp": "2026-08-02T20:57:20.576693",
+  "question": "Why is my data refresh failing?",
+  "intent": "answerable",
+  "retrieved_chunks": 3,
+  "retrieved_documents": [
+    "API",
+    "QA_CHECKLIST"
+  ],
+  "similarity_scores": [
+    0.5659812688827515,
+    0.5587767362594604,
+    0.5519521832466125
+  ],
+  "retrieval_time_ms": 32.81688690185547,
+  "generation_time_ms": 2813.7874603271484,
+  "verification_time_ms": 1.4984607696533203,
+  "retry_count": 0,
+  "total_latency_ms": 3518.543243408203,
+  "final_status": "success"
+}

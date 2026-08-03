@@ -14,15 +14,77 @@ from src.logger import get_logger
 logger = get_logger(__name__)
 
 def create_app() -> FastAPI:
-    """Configures and returns the FastAPI application instance."""
+    from contextlib import asynccontextmanager
+    
+    @asynccontextmanager
+    async def lifespan(app: FastAPI):
+        import json
+        from src.graph.nodes import Nodes
+        from src.graph.workflow import build_workflow
+        from src.api.routes import _ai_service
+        from src.llm.nvidia import NVIDIABuildLLM
+        from src.retriever.retrieval_engine import RetrievalEngine
+        from src.retriever.vector_index import VectorIndex
+        from langchain_huggingface import HuggingFaceEmbeddings
+        from src.config import config, BASE_DIR
+        
+        logger.info("Initializing LangGraph Workflow...")
+        llm = NVIDIABuildLLM()
+        
+        # Paths
+        chunks_path = BASE_DIR / "storage" / "processed_chunks.json"
+        index_path = BASE_DIR / "storage" / "faiss_index.bin"
+        metadata_path = BASE_DIR / "storage" / "faiss_metadata.json"
+        
+        vector_index = VectorIndex()
+        
+        if chunks_path.exists() and index_path.exists() and metadata_path.exists():
+            logger.info("[OK] Knowledge Base Found")
+            with open(chunks_path, "r", encoding="utf-8") as f:
+                processed_chunks = json.load(f)
+            vector_index.load(index_path, metadata_path)
+        else:
+            logger.warning("[WARN] Knowledge Base Missing")
+            logger.warning("Please run 'python scripts/initialize.py' to build it.")
+            processed_chunks = []
+            import faiss
+            vector_index.index = faiss.IndexFlatIP(vector_index.expected_dim)
+            vector_index.metadata = []
+        
+        # Load Embeddings
+        embedding_model = HuggingFaceEmbeddings(model_name=config.embedding_model_name)
+        
+        retrieval_engine = RetrievalEngine(vector_index, embedding_model, processed_chunks)
+        nodes = Nodes(llm, retrieval_engine)
+        workflow_app = build_workflow(nodes)
+        _ai_service.set_app(workflow_app)
+
+        # Expose upload service via app.state for dependency injection in routes
+        from src.services.upload_service import UploadService
+        app.state.upload_service = UploadService(retrieval_engine)
+        logger.info("[OK] Upload Service initialized")
+
+        yield
+        logger.info("Shutting down...")
+
     app = FastAPI(
         title="OrbitDesk AI Support API",
         description="Local-first AI support agent network.",
-        version="1.0.0"
+        version="1.0.0",
+        lifespan=lifespan
     )
     
+    from fastapi.middleware.cors import CORSMiddleware
+
     app.include_router(router)
     
+    app.add_middleware(
+        CORSMiddleware,
+        allow_origins=["http://localhost:3000", "http://127.0.0.1:3000"],
+        allow_credentials=True,
+        allow_methods=["*"],
+        allow_headers=["*"],
+    )
     # 1. Global Exception Handlers
     @app.exception_handler(Exception)
     async def global_exception_handler(request: Request, exc: Exception):

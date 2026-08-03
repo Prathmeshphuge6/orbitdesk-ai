@@ -11,7 +11,7 @@ interface UIStore extends UIState {
 
 export const useUIStore = create<UIStore>((set) => ({
   sidebarCollapsed: false,
-  rightPanelOpen: false,
+  rightPanelOpen: true,
   commandPaletteOpen: false,
   selectedPanel: "chat",
   mobileDrawerOpen: false,

@@ -1,4 +1,4 @@
-export type PanelType = "chat" | "explorer" | "evaluation" | "explainability";
+export type PanelType = "chat" | "explorer" | "evaluation" | "explainability" | "knowledge" | "documents" | "analytics" | "settings" | "admin";
 
 export interface UIState {
   sidebarCollapsed: boolean;

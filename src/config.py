@@ -33,7 +33,7 @@ class AppConfig(BaseModel):
     
     # API configuration
     nvidia_api_key: str = os.getenv("NVIDIA_API_KEY", "")
-    nvidia_model: str = os.getenv("NVIDIA_MODEL", "gemma-4-31b-it")
+    nvidia_model: str = os.getenv("NVIDIA_MODEL", "google/gemma-4-31b-it")
     
     # Retrieval configuration
     top_k_documents: int = int(os.getenv("TOP_K_DOCUMENTS", "3"))

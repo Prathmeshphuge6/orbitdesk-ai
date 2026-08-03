@@ -1,0 +1,22 @@
+{
+  "request_id": "55c01001-fa22-4000-9e12-2af7ab2325d9",
+  "timestamp": "2026-08-02T22:44:57.949947",
+  "question": "Scheduled exports",
+  "intent": "answerable",
+  "retrieved_chunks": 3,
+  "retrieved_documents": [
+    "DEPLOYMENT",
+    "QA_CHECKLIST"
+  ],
+  "similarity_scores": [
+    0.6466774344444275,
+    0.6419748067855835,
+    0.6297770738601685
+  ],
+  "retrieval_time_ms": 64.53084945678711,
+  "generation_time_ms": 786.9987487792969,
+  "verification_time_ms": 1.5671253204345703,
+  "retry_count": 0,
+  "total_latency_ms": 3338.4768962860107,
+  "final_status": "success"
+}

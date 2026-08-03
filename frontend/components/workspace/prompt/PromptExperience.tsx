@@ -6,7 +6,7 @@ import { MAX_PROMPT_LENGTH } from "../../../services/mock/prompts";
 import { useConversation } from "../../../hooks/useConversation";
 import { usePrompt } from "../../../hooks/usePrompt";
 
-import { PromptExamples } from "./PromptExamples";
+
 import { PromptInput } from "./PromptInput";
 import { RecentPrompts } from "./RecentPrompts";
 
@@ -36,7 +36,7 @@ export const PromptExperience = memo(function PromptExperience() {
   return (
     <section className="prompt-experience">
       <div className="prompt-experience__inner">
-        <PromptExamples onSelect={handlePromptSelect} prompts={promptExamples} />
+
         <PromptInput
           isLoading={isLoading}
           maxLength={MAX_PROMPT_LENGTH}

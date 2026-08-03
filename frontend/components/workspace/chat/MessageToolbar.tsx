@@ -1,6 +1,6 @@
 "use client";
 
-import { Check, Copy, Database, RotateCcw, ThumbsDown, ThumbsUp } from "lucide-react";
+import { Check, Copy, RotateCcw, ThumbsDown, ThumbsUp, Bookmark } from "lucide-react";
 import { memo, useState, type ReactNode } from "react";
 
 import { copyText } from "./copy";
@@ -33,6 +33,9 @@ function ToolbarButton({ disabled = false, icon, label, onClick }: ToolbarButton
 
 export const MessageToolbar = memo(function MessageToolbar({ content }: MessageToolbarProps) {
   const [isCopied, setIsCopied] = useState(false);
+  const [isLiked, setIsLiked] = useState(false);
+  const [isDisliked, setIsDisliked] = useState(false);
+  const [isBookmarked, setIsBookmarked] = useState(false);
 
   const handleCopy = async () => {
     const copied = await copyText(content);
@@ -46,14 +49,33 @@ export const MessageToolbar = memo(function MessageToolbar({ content }: MessageT
   return (
     <footer className="message-toolbar" aria-label="Assistant response actions">
       <ToolbarButton
-        icon={isCopied ? <Check aria-hidden="true" size={15} /> : <Copy aria-hidden="true" size={15} />}
+        icon={isCopied ? <Check aria-hidden="true" size={14} /> : <Copy aria-hidden="true" size={14} />}
         label={isCopied ? "Copied" : "Copy"}
         onClick={handleCopy}
       />
-      <ToolbarButton icon={<ThumbsUp aria-hidden="true" size={15} />} label="Helpful" />
-      <ToolbarButton icon={<ThumbsDown aria-hidden="true" size={15} />} label="Not Helpful" />
-      <ToolbarButton icon={<Database aria-hidden="true" size={15} />} label="View Sources" />
-      <ToolbarButton disabled icon={<RotateCcw aria-hidden="true" size={15} />} label="Regenerate" />
+      
+      {/* Separator */}
+      <div style={{ width: 1, height: 12, background: "var(--border-subtle)", margin: "0 4px" }} />
+      
+      <ToolbarButton 
+        icon={<ThumbsUp aria-hidden="true" size={14} fill={isLiked ? "currentColor" : "none"} />} 
+        label="Helpful" 
+        onClick={() => { setIsLiked(!isLiked); setIsDisliked(false); }}
+      />
+      <ToolbarButton 
+        icon={<ThumbsDown aria-hidden="true" size={14} fill={isDisliked ? "currentColor" : "none"} />} 
+        label="Not Helpful" 
+        onClick={() => { setIsDisliked(!isDisliked); setIsLiked(false); }}
+      />
+      
+      <div style={{ width: 1, height: 12, background: "var(--border-subtle)", margin: "0 4px" }} />
+      
+      <ToolbarButton 
+        icon={<Bookmark aria-hidden="true" size={14} fill={isBookmarked ? "currentColor" : "none"} />} 
+        label="Bookmark" 
+        onClick={() => setIsBookmarked(!isBookmarked)}
+      />
+      <ToolbarButton disabled icon={<RotateCcw aria-hidden="true" size={14} />} label="Regenerate" />
     </footer>
   );
 });

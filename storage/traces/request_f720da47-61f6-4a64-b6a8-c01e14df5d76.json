@@ -1,0 +1,23 @@
+{
+  "request_id": "f720da47-61f6-4a64-b6a8-c01e14df5d76",
+  "timestamp": "2026-08-02T22:57:42.554489",
+  "question": "How do I recover from a failed backup restore?",
+  "intent": "answerable",
+  "retrieved_chunks": 3,
+  "retrieved_documents": [
+    "doc_a1915b13388c",
+    "API",
+    "DEPLOYMENT"
+  ],
+  "similarity_scores": [
+    0.6253402829170227,
+    0.5495961904525757,
+    0.5394555330276489
+  ],
+  "retrieval_time_ms": 55.832862854003906,
+  "generation_time_ms": 983.6511611938477,
+  "verification_time_ms": 2.7129650115966797,
+  "retry_count": 1,
+  "total_latency_ms": 1534.179925918579,
+  "final_status": "failed"
+}

@@ -1,0 +1,15 @@
+{
+  "request_id": "e77e4951-30ef-4bbd-934c-24f70687f987",
+  "timestamp": "2026-08-02T20:25:25.965148",
+  "question": "h",
+  "intent": null,
+  "retrieved_chunks": 0,
+  "retrieved_documents": [],
+  "similarity_scores": [],
+  "retrieval_time_ms": 0.0,
+  "generation_time_ms": 0.0,
+  "verification_time_ms": 0.0,
+  "retry_count": 0,
+  "total_latency_ms": 342.2503471374512,
+  "final_status": "failed"
+}

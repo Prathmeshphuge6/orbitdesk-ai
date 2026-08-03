@@ -1,0 +1,22 @@
+{
+  "request_id": "43809862-2c4a-48a9-8ec0-2f10e996e3b2",
+  "timestamp": "2026-08-02T20:54:20.869715",
+  "question": "Incident Priority Matrix\nPriority\tDescription\tResponse Time\tResolution Target\tBusiness Impact\tEscalation Level\nP1\tCritical outage\t15 minutes\t2 Hours\tComplete production outage\tCIO / Infrastructure Head\nP2\tMajor issue\t30 minutes\t4 Hours\tMultiple users affected\tIT Manager\nP3\tMinor issue\t4 Hours\t1 Business Day\tSingle department affected\tTeam Lead\nP4\tLow priority request\t1 Business Day\t3 Business Days\tCosmetic or enhancement\tService Desk\nP5\tService Request\t2 Business Days\t5 Business Days\tStandard request\tHelpdesk",
+  "intent": "answerable",
+  "retrieved_chunks": 3,
+  "retrieved_documents": [
+    "QA_CHECKLIST",
+    "DEMO_SCRIPT"
+  ],
+  "similarity_scores": [
+    0.6438880562782288,
+    0.6251072287559509,
+    0.6210328340530396
+  ],
+  "retrieval_time_ms": 85.39438247680664,
+  "generation_time_ms": 2520.7996368408203,
+  "verification_time_ms": 1.6949176788330078,
+  "retry_count": 0,
+  "total_latency_ms": 3245.140790939331,
+  "final_status": "success"
+}

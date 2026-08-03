@@ -31,3 +31,39 @@ class MetricResponse(BaseModel):
 class EvaluationReportResponse(BaseModel):
     metrics: Dict[str, Any]
     results: List[Dict[str, Any]]
+
+# --- Knowledge Base Upload ---
+
+class UploadResponse(BaseModel):
+    document_id: str
+    filename: str
+    chunks_added: int
+    status: str = "processing"
+    message: str = ""
+
+class DocumentMetadata(BaseModel):
+    document_id: str
+    filename: str
+    sha256: str
+    uploaded_at: str
+    file_size: int
+    page_count: int
+    chunk_count: int
+    embedding_model: str
+    status: str
+
+class KnowledgeDocumentsResponse(BaseModel):
+    documents: List[DocumentMetadata]
+
+class KnowledgeStatsResponse(BaseModel):
+    documents: int
+    pages: int
+    chunks: int
+    embeddings: int
+    index_size: str
+    last_updated: str
+
+class DeleteDocumentResponse(BaseModel):
+    success: bool
+    message: str
+

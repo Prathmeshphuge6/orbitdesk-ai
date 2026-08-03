@@ -1,0 +1,15 @@
+{
+  "total_embeddings": 22,
+  "embedding_dimension": 384,
+  "duplicates_rejected": 0,
+  "total_rejected": 0,
+  "generation_time_seconds": 0.84,
+  "average_embedding_time_seconds": 0.0382,
+  "rejection_details": {
+    "nan": 0,
+    "inf": 0,
+    "wrong_dimension": 0,
+    "duplicate_vectors": 0,
+    "total_rejected": 0
+  }
+}

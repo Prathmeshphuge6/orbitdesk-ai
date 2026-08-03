@@ -1,0 +1,15 @@
+{
+  "request_id": "8ae52824-6458-41c2-ae29-30d235925793",
+  "timestamp": "2026-08-02T22:55:09.770625",
+  "question": "what are the major issue of customer",
+  "intent": "clarification",
+  "retrieved_chunks": 0,
+  "retrieved_documents": [],
+  "similarity_scores": [],
+  "retrieval_time_ms": 0.0,
+  "generation_time_ms": 0.0,
+  "verification_time_ms": 0.0,
+  "retry_count": 0,
+  "total_latency_ms": 702.7266025543213,
+  "final_status": "success"
+}

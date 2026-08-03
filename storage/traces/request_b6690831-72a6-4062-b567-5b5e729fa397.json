@@ -1,0 +1,23 @@
+{
+  "request_id": "b6690831-72a6-4062-b567-5b5e729fa397",
+  "timestamp": "2026-08-02T22:42:37.282335",
+  "question": "API credentials",
+  "intent": "answerable",
+  "retrieved_chunks": 3,
+  "retrieved_documents": [
+    "DEMO_SCRIPT",
+    "API",
+    "QA_CHECKLIST"
+  ],
+  "similarity_scores": [
+    0.5972926616668701,
+    0.5882889032363892,
+    0.5829877853393555
+  ],
+  "retrieval_time_ms": 1256.732702255249,
+  "generation_time_ms": 3994.4112300872803,
+  "verification_time_ms": 4.997968673706055,
+  "retry_count": 0,
+  "total_latency_ms": 6144.544363021851,
+  "final_status": "success"
+}

@@ -1,0 +1,23 @@
+{
+  "request_id": "91d375b3-2200-4bfc-b864-e2bbf595249d",
+  "timestamp": "2026-08-02T20:54:58.580190",
+  "question": "What is the response time for a P1 incident?",
+  "intent": "answerable",
+  "retrieved_chunks": 3,
+  "retrieved_documents": [
+    "API",
+    "QA_CHECKLIST",
+    "DEMO_SCRIPT"
+  ],
+  "similarity_scores": [
+    0.5971436500549316,
+    0.5947605967521667,
+    0.5770978927612305
+  ],
+  "retrieval_time_ms": 54.75950241088867,
+  "generation_time_ms": 1837.9840850830078,
+  "verification_time_ms": 2.2661685943603516,
+  "retry_count": 0,
+  "total_latency_ms": 2286.4253520965576,
+  "final_status": "success"
+}

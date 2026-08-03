@@ -1,0 +1,21 @@
+{
+  "request_id": "142308b8-6bf9-426f-a749-739da7647199",
+  "timestamp": "2026-08-02T20:51:15.280588",
+  "question": "Why did my scheduled export fail?",
+  "intent": "answerable",
+  "retrieved_chunks": 3,
+  "retrieved_documents": [
+    "QA_CHECKLIST"
+  ],
+  "similarity_scores": [
+    0.6567395329475403,
+    0.6283921003341675,
+    0.6231033205986023
+  ],
+  "retrieval_time_ms": 365.62609672546387,
+  "generation_time_ms": 2702.552556991577,
+  "verification_time_ms": 1.483917236328125,
+  "retry_count": 0,
+  "total_latency_ms": 3590.573310852051,
+  "final_status": "success"
+}

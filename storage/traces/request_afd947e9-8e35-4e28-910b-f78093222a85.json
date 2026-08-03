@@ -1,0 +1,23 @@
+{
+  "request_id": "afd947e9-8e35-4e28-910b-f78093222a85",
+  "timestamp": "2026-08-02T22:55:53.877345",
+  "question": "What is the issue described in KB-001",
+  "intent": "answerable",
+  "retrieved_chunks": 3,
+  "retrieved_documents": [
+    "doc_a1915b13388c",
+    "DEMO_SCRIPT",
+    "QA_CHECKLIST"
+  ],
+  "similarity_scores": [
+    0.7575000524520874,
+    0.6394899487495422,
+    0.6032845973968506
+  ],
+  "retrieval_time_ms": 47.3484992980957,
+  "generation_time_ms": 1272.2644805908203,
+  "verification_time_ms": 1.5037059783935547,
+  "retry_count": 0,
+  "total_latency_ms": 1849.9796390533447,
+  "final_status": "success"
+}

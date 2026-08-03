@@ -50,12 +50,18 @@ See [ARCHITECTURE.md](./ARCHITECTURE.md) for detailed diagrams.
    # Edit .env and add your NVIDIA_API_KEY
    ```
 
-3. **Launch Services:**
+3. **Initialize Knowledge Base:**
+   *Required before first startup to build the local vector search index.*
+   ```bash
+   python scripts/initialize.py
+   ```
+
+4. **Launch Services:**
    ```bash
    docker-compose up --build
    ```
 
-4. **Access the App:**
+5. **Access the App:**
    - Frontend: `http://localhost:3000`
    - Backend API Docs: `http://localhost:8000/docs`
 

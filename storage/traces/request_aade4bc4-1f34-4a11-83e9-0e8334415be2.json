@@ -1,0 +1,23 @@
+{
+  "request_id": "aade4bc4-1f34-4a11-83e9-0e8334415be2",
+  "timestamp": "2026-08-02T23:10:45.113322",
+  "question": "A virtual machine has unexpectedly stopped. What should be done first?",
+  "intent": "answerable",
+  "retrieved_chunks": 3,
+  "retrieved_documents": [
+    "doc_a1915b13388c",
+    "DEMO_SCRIPT",
+    "QA_CHECKLIST"
+  ],
+  "similarity_scores": [
+    0.6661815643310547,
+    0.6197192668914795,
+    0.60797518491745
+  ],
+  "retrieval_time_ms": 71.95210456848145,
+  "generation_time_ms": 1947.3776817321777,
+  "verification_time_ms": 1.4612674713134766,
+  "retry_count": 0,
+  "total_latency_ms": 3409.0466499328613,
+  "final_status": "success"
+}

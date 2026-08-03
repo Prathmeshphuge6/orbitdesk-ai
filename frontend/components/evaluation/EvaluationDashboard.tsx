@@ -13,14 +13,16 @@ export function EvaluationDashboard() {
   const { data, isLoading, errorType, errorMessage, backendHealth, currentModel, embeddingModel, refreshMetrics } = useEvaluation();
 
   return (
-    <div className="flex flex-col h-full w-full bg-[var(--bg-primary)] overflow-y-auto p-6 md:p-8">
+    <div className="flex flex-col h-full w-full bg-[var(--bg-primary)] overflow-y-auto p-6 md:p-10">
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-8">
         <div>
-          <h1 className="text-2xl font-bold text-[var(--text-primary)] flex items-center gap-2">
-            <BarChart2 className="text-[var(--brand-primary)]" />
+          <h1 className="text-[24px] font-bold text-[var(--text-primary)] flex items-center gap-2.5 tracking-tight">
+            <div className="flex items-center justify-center w-8 h-8 rounded-lg bg-[var(--accent-subtle)] text-[var(--accent)] border border-[var(--accent-border)]">
+              <BarChart2 size={16} strokeWidth={2.5} />
+            </div>
             Evaluation Dashboard
           </h1>
-          <p className="text-sm text-[var(--text-secondary)] mt-1">
+          <p className="text-[14px] text-[var(--text-secondary)] mt-2 font-medium">
             RAG Pipeline Performance Metrics
           </p>
         </div>
@@ -28,10 +30,10 @@ export function EvaluationDashboard() {
         <button 
           onClick={refreshMetrics}
           disabled={isLoading}
-          className="flex items-center justify-center gap-2 px-4 py-2 bg-[var(--bg-surface)] border border-[var(--border-subtle)] text-[var(--text-primary)] rounded-md hover:bg-[var(--bg-hover)] transition-colors text-sm font-medium focus:outline-none focus:ring-2 focus:ring-[var(--brand-primary)] disabled:opacity-50 disabled:cursor-not-allowed"
+          className="header-action-btn header-action-btn--accent h-9 px-4"
           aria-label="Refresh metrics"
         >
-          <RefreshCw size={16} className={isLoading ? "animate-spin" : ""} />
+          <RefreshCw size={14} className={isLoading ? "animate-spin" : ""} strokeWidth={2.5} />
           Refresh
         </button>
       </div>
@@ -39,7 +41,7 @@ export function EvaluationDashboard() {
       {(errorType || !data) ? (
         <EvaluationEmpty errorType={errorType} errorMessage={errorMessage} onRefresh={refreshMetrics} />
       ) : (
-        <div className="flex flex-col w-full max-w-6xl mx-auto space-y-2 animate-in fade-in duration-300">
+        <div className="flex flex-col w-full max-w-6xl space-y-3 animate-in fade-in duration-300">
           <VerificationSummary 
             lastUpdated={data.lastUpdated}
             backendHealth={backendHealth}
@@ -57,7 +59,7 @@ export function EvaluationDashboard() {
               title="JSON Validity" 
               value={`${data.metrics.jsonValidity.toFixed(1)}%`} 
               progress={data.metrics.jsonValidity}
-              progressColor="bg-green-500"
+              progressColor="bg-[var(--success)]"
             />
             <MetricCard 
               title="Retry Count" 
@@ -68,7 +70,7 @@ export function EvaluationDashboard() {
               title="Escalation Rate" 
               value={`${data.metrics.escalationRate.toFixed(1)}%`} 
               progress={data.metrics.escalationRate}
-              progressColor="bg-orange-500"
+              progressColor="bg-[var(--warning)]"
               subtitle="Fallback to human"
             />
             <MetricCard 

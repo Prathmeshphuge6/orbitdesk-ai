@@ -1,0 +1,22 @@
+{
+  "request_id": "b0d47173-3b92-43f6-948b-1858cfc2bbcc",
+  "timestamp": "2026-08-02T23:11:25.775951",
+  "question": "Why is my multifactor authentication failing?",
+  "intent": "answerable",
+  "retrieved_chunks": 3,
+  "retrieved_documents": [
+    "API",
+    "QA_CHECKLIST"
+  ],
+  "similarity_scores": [
+    0.584497332572937,
+    0.5840847492218018,
+    0.5683010816574097
+  ],
+  "retrieval_time_ms": 75.05345344543457,
+  "generation_time_ms": 823.326826095581,
+  "verification_time_ms": 1.2230873107910156,
+  "retry_count": 0,
+  "total_latency_ms": 2856.2114238739014,
+  "final_status": "success"
+}

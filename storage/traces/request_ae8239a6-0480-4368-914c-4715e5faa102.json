@@ -1,0 +1,23 @@
+{
+  "request_id": "ae8239a6-0480-4368-914c-4715e5faa102",
+  "timestamp": "2026-08-02T23:10:19.295829",
+  "question": "A user cannot log in after their password expires. Which KB article applies?",
+  "intent": "answerable",
+  "retrieved_chunks": 3,
+  "retrieved_documents": [
+    "doc_a1915b13388c",
+    "API",
+    "QA_CHECKLIST"
+  ],
+  "similarity_scores": [
+    0.7244781851768494,
+    0.6580389142036438,
+    0.5736850500106812
+  ],
+  "retrieval_time_ms": 62.612295150756836,
+  "generation_time_ms": 1062.896728515625,
+  "verification_time_ms": 1.9173622131347656,
+  "retry_count": 0,
+  "total_latency_ms": 1497.5011348724365,
+  "final_status": "success"
+}

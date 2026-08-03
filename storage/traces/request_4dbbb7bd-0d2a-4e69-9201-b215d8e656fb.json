@@ -1,0 +1,23 @@
+{
+  "request_id": "4dbbb7bd-0d2a-4e69-9201-b215d8e656fb",
+  "timestamp": "2026-08-02T22:54:01.650645",
+  "question": "explain me",
+  "intent": "answerable",
+  "retrieved_chunks": 3,
+  "retrieved_documents": [
+    "DEMO_SCRIPT",
+    "API",
+    "QA_CHECKLIST"
+  ],
+  "similarity_scores": [
+    0.6067883968353271,
+    0.5717629790306091,
+    0.5631890296936035
+  ],
+  "retrieval_time_ms": 57.36804008483887,
+  "generation_time_ms": 1548.0194091796875,
+  "verification_time_ms": 1.4619827270507812,
+  "retry_count": 0,
+  "total_latency_ms": 2119.8372840881348,
+  "final_status": "success"
+}

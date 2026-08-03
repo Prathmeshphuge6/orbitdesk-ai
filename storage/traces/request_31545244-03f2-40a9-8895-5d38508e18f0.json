@@ -1,0 +1,22 @@
+{
+  "request_id": "31545244-03f2-40a9-8895-5d38508e18f0",
+  "timestamp": "2026-08-02T20:57:08.537513",
+  "question": "How do API credentials rotate?",
+  "intent": "answerable",
+  "retrieved_chunks": 3,
+  "retrieved_documents": [
+    "API",
+    "DEMO_SCRIPT"
+  ],
+  "similarity_scores": [
+    0.6096872687339783,
+    0.588060736656189,
+    0.5874369144439697
+  ],
+  "retrieval_time_ms": 73.8990306854248,
+  "generation_time_ms": 1102.6456356048584,
+  "verification_time_ms": 1.5630722045898438,
+  "retry_count": 0,
+  "total_latency_ms": 1650.1054763793945,
+  "final_status": "success"
+}
