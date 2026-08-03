@@ -1,0 +1,23 @@
+{
+  "request_id": "d78fc6fa-daba-4fad-a256-950547f120f6",
+  "timestamp": "2026-08-03T15:03:02.605092",
+  "question": "give me overview of enterprise dataset",
+  "intent": "answerable",
+  "retrieved_chunks": 3,
+  "retrieved_documents": [
+    "doc_a1915b13388c",
+    "API",
+    "DEMO_SCRIPT"
+  ],
+  "similarity_scores": [
+    0.7031250596046448,
+    0.6715590357780457,
+    0.6529896855354309
+  ],
+  "retrieval_time_ms": 77.67057418823242,
+  "generation_time_ms": 1375.4174709320068,
+  "verification_time_ms": 1.4948844909667969,
+  "retry_count": 0,
+  "total_latency_ms": 1804.253339767456,
+  "final_status": "success"
+}

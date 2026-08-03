@@ -1,0 +1,22 @@
+{
+  "request_id": "658e68d3-c807-43df-8e0e-f50c18e0d24b",
+  "timestamp": "2026-08-03T15:03:27.759439",
+  "question": "give me issues about enterprise dataset",
+  "intent": "answerable",
+  "retrieved_chunks": 3,
+  "retrieved_documents": [
+    "doc_a1915b13388c",
+    "DEMO_SCRIPT"
+  ],
+  "similarity_scores": [
+    0.7593846321105957,
+    0.6616291999816895,
+    0.6567960977554321
+  ],
+  "retrieval_time_ms": 45.39632797241211,
+  "generation_time_ms": 7344.770431518555,
+  "verification_time_ms": 1.4145374298095703,
+  "retry_count": 0,
+  "total_latency_ms": 7821.87032699585,
+  "final_status": "success"
+}

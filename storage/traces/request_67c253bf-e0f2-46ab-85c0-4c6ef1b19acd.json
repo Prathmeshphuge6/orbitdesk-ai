@@ -1,0 +1,15 @@
+{
+  "request_id": "67c253bf-e0f2-46ab-85c0-4c6ef1b19acd",
+  "timestamp": "2026-08-03T14:53:48.300033",
+  "question": "explain me more in detailed where is issue and how we can resolve",
+  "intent": "clarification",
+  "retrieved_chunks": 0,
+  "retrieved_documents": [],
+  "similarity_scores": [],
+  "retrieval_time_ms": 0.0,
+  "generation_time_ms": 0.0,
+  "verification_time_ms": 0.0,
+  "retry_count": 0,
+  "total_latency_ms": 545.6087589263916,
+  "final_status": "success"
+}

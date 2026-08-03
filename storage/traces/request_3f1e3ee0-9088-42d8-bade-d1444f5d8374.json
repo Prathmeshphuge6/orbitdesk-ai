@@ -1,0 +1,22 @@
+{
+  "request_id": "3f1e3ee0-9088-42d8-bade-d1444f5d8374",
+  "timestamp": "2026-08-03T14:54:42.679774",
+  "question": "explain me more in detailed about enterprise dataset where is issue and how we can resolve",
+  "intent": "answerable",
+  "retrieved_chunks": 3,
+  "retrieved_documents": [
+    "doc_a1915b13388c",
+    "DEMO_SCRIPT"
+  ],
+  "similarity_scores": [
+    0.778588593006134,
+    0.6772397756576538,
+    0.6545265913009644
+  ],
+  "retrieval_time_ms": 63.99083137512207,
+  "generation_time_ms": 3606.32061958313,
+  "verification_time_ms": 1.3256072998046875,
+  "retry_count": 0,
+  "total_latency_ms": 4001.387119293213,
+  "final_status": "success"
+}

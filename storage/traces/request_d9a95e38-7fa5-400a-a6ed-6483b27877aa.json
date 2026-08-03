@@ -1,0 +1,15 @@
+{
+  "request_id": "d9a95e38-7fa5-400a-a6ed-6483b27877aa",
+  "timestamp": "2026-08-03T14:54:02.697405",
+  "question": "explain me more in detailed",
+  "intent": "clarification",
+  "retrieved_chunks": 0,
+  "retrieved_documents": [],
+  "similarity_scores": [],
+  "retrieval_time_ms": 0.0,
+  "generation_time_ms": 0.0,
+  "verification_time_ms": 0.0,
+  "retry_count": 0,
+  "total_latency_ms": 515.4149532318115,
+  "final_status": "success"
+}
